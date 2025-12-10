@@ -1,0 +1,12 @@
+.encuesta form{ display:grid; gap: var(--space-4); }
+.encuesta .progreso{ margin: 6px 0 12px; }
+.encuesta .barra{
+  height:8px; background:#e5e7eb; border-radius:999px; overflow:hidden;
+}
+.encuesta .barra > div{ height:100%; background: var(--primary); }
+.encuesta .pregunta{
+  background:#fff; border:1px solid var(--border); border-radius:var(--radius);
+  padding: var(--space-3);
+}
+.encuesta .opciones label{ margin-right: 10px; }
+.encuesta .acciones{ display:flex; gap:10px; flex-wrap:wrap; }

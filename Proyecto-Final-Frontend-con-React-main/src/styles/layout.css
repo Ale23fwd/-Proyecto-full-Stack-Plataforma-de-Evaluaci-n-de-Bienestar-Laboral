@@ -1,0 +1,48 @@
+/* Contenedor central para cada página */
+.page{
+  max-width: 980px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+}
+
+/* Barra superior */
+.navbar{
+  background: var(--color-surface, #ffffff);
+  border-bottom: 1px solid var(--border);
+  padding: var(--space-2) var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+/* Marca de la app */
+.nav-brand{
+  color: var(--primary);
+}
+
+/* Footer */
+.footer{
+  margin-top: var(--space-8);
+  padding: var(--space-6) var(--space-4);
+  background: var(--color-surface, #ffffff);
+  border-top: 1px solid var(--border);
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.footer h4{
+  margin-bottom: var(--space-2);
+}
+
+.footer-links{
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: var(--space-2) 0;
+  flex-wrap: wrap;
+}

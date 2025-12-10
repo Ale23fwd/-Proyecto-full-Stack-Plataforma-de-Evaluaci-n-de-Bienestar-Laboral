@@ -1,0 +1,55 @@
+/* Reset básico y consistente (nivel profe) */
+
+/* Modelo de caja consistente en toda la app */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Quitamos márgenes por defecto del navegador */
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Aseguramos que el contenedor raíz ocupe toda la altura disponible */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+/* Imágenes fluidas que nunca se desborden de su contenedor */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Listas sin viñetas por defecto (las manejamos con clases) */
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+/* Formularios usando la misma fuente que el body */
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+}
+
+/* Quitamos borde feo por defecto en botones, pero mantenemos accesibilidad */
+button {
+  border: none;
+}
+
+/* Aseguramos que el enfoque siga siendo visible (el estilo bonito lo damos en base.css) */
+:focus-visible {
+  outline-offset: 2px;
+}

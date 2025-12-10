@@ -1,0 +1,5 @@
+.acerca ul{ display:grid; gap:6px; }
+.acerca li{ padding-left: 10px; position: relative; }
+.acerca li::before{
+  content:"•"; position:absolute; left:0; top:0; color: var(--primary);
+}

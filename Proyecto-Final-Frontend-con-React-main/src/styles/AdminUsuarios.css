@@ -1,0 +1,7 @@
+.admin-usuarios .form{ background:#fff; border:1px solid var(--border); border-radius:var(--radius); padding: var(--space-4); margin-bottom: var(--space-4); }
+.admin-usuarios .grid-2{ display:grid; gap: var(--space-3); }
+@media (min-width: 720px){ .admin-usuarios .grid-2{ grid-template-columns: 1fr 1fr; gap: var(--space-4); } }
+.admin-usuarios .listado li{
+  background:#fff; border:1px solid var(--border); border-radius:var(--radius);
+  padding:8px 10px; margin-bottom:8px;
+}

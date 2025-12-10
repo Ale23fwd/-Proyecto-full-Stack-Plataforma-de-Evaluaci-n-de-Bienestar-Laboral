@@ -1,0 +1,11 @@
+.reportes .filtros{ display:flex; flex-wrap:wrap; gap:10px; align-items:end; margin-bottom: var(--space-3); }
+.reportes .bloque{ background:#fff; border:1px solid var(--border); border-radius:var(--radius); padding: var(--space-3); margin-top: var(--space-3); }
+
+/* barritas discretas 1..5 sin inline style */
+.barra{ height:8px; background:#e5e7eb; border-radius:999px; overflow:hidden; }
+.barra > span{ display:block; height:100%; background: var(--primary); }
+.p1 .barra > span{ width:20%; }
+.p2 .barra > span{ width:40%; }
+.p3 .barra > span{ width:60%; }
+.p4 .barra > span{ width:80%; }
+.p5 .barra > span{ width:100%; }

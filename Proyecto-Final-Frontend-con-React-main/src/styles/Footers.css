@@ -1,0 +1,6 @@
+.footer h4{ margin-bottom: var(--space-2); }
+.footer h5{ margin-top: var(--space-4); }
+.footer .footer-links{
+  display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:6px;
+}
+.footer small{ display:block; margin-top: var(--space-3); color: var(--color-muted); }

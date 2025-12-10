@@ -1,0 +1,31 @@
+:root{
+  /* Colores base */
+  --color-bg: #E6F1EB;            /* fondo verdoso claro */
+  --color-surface: #ffffff;       /* tarjetas / navbar / footer */
+  --color-text: #1f2933;          /* texto principal */
+  --color-muted: #6b7280;         /* texto secundario */
+
+  /* Paleta principal: verde musgo + variantes */
+  --primary: #214032;             /* verde musgo */
+  --primary-700: #172A24;         /* verde más oscuro para hover */
+
+  /* Acentos (amarillo) */
+  --accent: #FACC15;
+  --accent-soft: rgba(250, 204, 21, 0.12);
+
+  /* Estados */
+  --success: #16a34a;
+  --danger: #e11d48;
+
+  /* Bordes y radios */
+  --border: #d1d5db;
+  --radius: 10px;
+
+  /* Espacios */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+}

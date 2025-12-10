@@ -1,0 +1,5 @@
+.contacto form{
+  background:#fff; border:1px solid var(--border); border-radius:var(--radius);
+  padding: var(--space-4); max-width: 720px; margin-top: var(--space-2);
+}
+.contacto form > div{ margin-bottom: var(--space-3); }

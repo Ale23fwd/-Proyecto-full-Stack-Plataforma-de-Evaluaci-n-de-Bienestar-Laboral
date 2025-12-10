@@ -1,0 +1,103 @@
+/* Estilos específicos del Navbar (encima de lo definido en layout.css) */
+
+.nav-main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+/* Contenedor de enlaces */
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Enlaces del menú: apariencia tipo "pastilla" suave */
+.nav-links a {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text, #1f2933);
+  text-decoration: none;
+  background: transparent;
+  transition:
+    background-color 0.16s ease,
+    color 0.16s ease;
+}
+
+.nav-links a:hover {
+  background-color: rgba(250, 204, 21, 0.18); /* amarillo suave */
+  color: var(--primary-700, #172A24);
+  text-decoration: none;
+}
+
+/* Zona derecha con email + botón salir */
+.nav-session {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-user {
+  font-size: 0.9rem;
+  color: var(--color-muted, #6b7280);
+}
+
+/* Botón salir: colores fijos para evitar que se vuelva blanco */
+.nav-logout-btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--primary, #214032);
+  background: var(--primary, #214032);
+  color: #ffffff;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition:
+    background-color 0.16s ease,
+    border-color 0.16s ease,
+    box-shadow 0.16s ease,
+    transform 0.06s ease;
+}
+
+.nav-logout-btn:hover,
+.nav-logout-btn:focus-visible {
+  background: var(--primary-700, #172A24);
+  border-color: var(--primary-700, #172A24);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.25);
+  transform: translateY(-1px);
+}
+
+.nav-logout-btn:active {
+  background: var(--primary-700, #172A24);
+  border-color: var(--primary-700, #172A24);
+  color: #ffffff;
+  box-shadow: none;
+  transform: translateY(0);
+}
+
+/* Ajustes responsivos */
+@media (max-width: 900px) {
+  .nav-main {
+    width: 100%;
+  }
+}
+
+@media (max-width: 720px) {
+  .navbar {
+    align-items: flex-start;
+  }
+
+  .nav-main {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    gap: 6px;
+  }
+}

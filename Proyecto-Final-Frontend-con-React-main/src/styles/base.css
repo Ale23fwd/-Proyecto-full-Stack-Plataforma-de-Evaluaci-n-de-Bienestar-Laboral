@@ -1,0 +1,103 @@
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, "Helvetica Neue", Arial;
+  line-height: 1.5;
+}
+
+/* Títulos destacados en verde musgo */
+h1,
+h2,
+h3 {
+  color: var(--primary);
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: var(--space-4);
+}
+
+h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: var(--space-4) 0 var(--space-2);
+}
+
+/* Texto general */
+p {
+  margin: var(--space-2) 0;
+}
+
+small {
+  color: var(--color-muted);
+}
+
+/* Citas con fondo suave y borde amarillo */
+blockquote {
+  margin: var(--space-2) 0;
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  border-left: 4px solid var(--accent);
+  background: var(--accent-soft);
+  font-style: italic;
+}
+
+/* Enlaces */
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Botones */
+button {
+  padding: 8px 14px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Botón principal reutilizable (ej: Encuesta) */
+button.primary {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+button.primary:hover {
+  background: var(--primary-700);
+}
+
+/* Campos de formulario */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+}
+
+label {
+  font-weight: 600;
+}
+
+/* Enfoque accesible */
+input:focus,
+select:focus,
+textarea:focus,
+button:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

@@ -1,0 +1,6 @@
+.home .quote{
+  background:#fff; border:1px solid var(--border); border-radius:var(--radius);
+  padding:12px 16px; margin:10px 0; font-style:italic; color: var(--color-muted);
+}
+.home .quick{ display:flex; gap:10px; flex-wrap:wrap; margin:12px 0; }
+.home ul{ display:grid; gap:8px; }

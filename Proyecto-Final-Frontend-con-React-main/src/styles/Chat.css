@@ -1,0 +1,10 @@
+.chat .panel-envio{
+  background:#fff; border:1px solid var(--border); border-radius:var(--radius);
+  padding: var(--space-3); margin-bottom: var(--space-3);
+}
+.chat .chat-list{ display:grid; gap:10px; }
+.chat .chat-item{
+  background:#fff; border:1px solid var(--border); border-radius:var(--radius);
+  padding:10px 12px;
+}
+.chat .fecha{ font-size:12px; color: var(--color-muted); }

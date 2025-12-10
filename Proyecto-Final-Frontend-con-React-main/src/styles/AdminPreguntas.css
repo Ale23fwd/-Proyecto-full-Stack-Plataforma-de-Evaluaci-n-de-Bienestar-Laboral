@@ -1,0 +1,6 @@
+.admin-preguntas .form{ background:#fff; border:1px solid var(--border); border-radius:var(--radius); padding: var(--space-4); margin-bottom: var(--space-4); }
+.admin-preguntas .listado li{
+  background:#fff; border:1px solid var(--border); border-radius:var(--radius);
+  padding:8px 10px; margin-bottom:8px;
+}
+.admin-preguntas .autollenado button{ margin-right:6px; margin-top:6px; }

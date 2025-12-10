@@ -1,0 +1,5 @@
+.admin-areas .form{ background:#fff; border:1px solid var(--border); border-radius:var(--radius); padding: var(--space-4); margin-bottom: var(--space-4); }
+.admin-areas .listado li{
+  background:#fff; border:1px solid var(--border); border-radius:var(--radius);
+  padding:8px 10px; margin-bottom:8px;
+}

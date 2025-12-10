@@ -1,0 +1,4 @@
+.comparar .filtros{ display:flex; flex-wrap:wrap; gap:10px; align-items:end; margin-bottom: var(--space-3); }
+.comparar .bloque{ background:#fff; border:1px solid var(--border); border-radius:var(--radius); padding: var(--space-3); margin-top: var(--space-3); }
+.comparar ul{ display:grid; gap:6px; }
+.badge{ display:inline-block; padding:2px 8px; border-radius:999px; background:#eef2ff; }

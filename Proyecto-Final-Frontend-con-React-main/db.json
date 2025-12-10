@@ -1,0 +1,318 @@
+{
+  "usuarios": [
+    {
+      "id": "admin-1",
+      "nombre": "Admin",
+      "apellido": "Principal",
+      "sexo": "M",
+      "fechaNacimiento": "1990-01-01",
+      "email": "admin@test.com",
+      "password": "1234",
+      "rol": "admin",
+      "areaId": ""
+    },
+    {
+      "id": "1759372279962",
+      "nombre": "maria",
+      "apellido": "mora",
+      "sexo": "F",
+      "fechaNacimiento": "1990-10-10",
+      "email": "mmora@gmail.com",
+      "password": "1234",
+      "rol": "user",
+      "areaId": "1759371730781"
+    },
+    {
+      "id": "1759372605282",
+      "nombre": "juan",
+      "apellido": "mora",
+      "sexo": "M",
+      "fechaNacimiento": "1990-10-10",
+      "email": "jmora@gmail.com",
+      "password": "1234",
+      "rol": "user",
+      "areaId": "1759371743761"
+    },
+    {
+      "id": "1759415874195",
+      "nombre": "ana",
+      "apellido": "mora",
+      "sexo": "F",
+      "fechaNacimiento": "1990-10-10",
+      "email": "amora@gmail.com",
+      "password": "1234",
+      "rol": "user",
+      "areaId": "1759371755183"
+    }
+  ],
+  "areas": [
+    {
+      "id": "1759371730781",
+      "nombre": "Ventas"
+    },
+    {
+      "id": "1759371743761",
+      "nombre": "RRHH"
+    },
+    {
+      "id": "1759371755183",
+      "nombre": "Cobros"
+    },
+    {
+      "id": "1759412762042",
+      "nombre": "SAC"
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "1759371368144",
+      "texto": "¿Cómo te sentís hoy en tu trabajo?",
+      "tipo": "escala"
+    },
+    {
+      "id": "1759371382947",
+      "texto": "¿Considerás que tu carga de trabajo es manejable?",
+      "tipo": "opcion",
+      "opciones": [
+        "Sí",
+        "No"
+      ]
+    },
+    {
+      "id": "1759371423777",
+      "texto": "¿Con qué frecuencia recibís retroalimentación de tu jefe directo?",
+      "tipo": "opcion",
+      "opciones": [
+        "Siempre",
+        "Frecuentemente",
+        "A veces",
+        "Nunca"
+      ]
+    },
+    {
+      "id": "1759371457093",
+      "texto": "¿Qué tan motivado te sentís con tus tareas actuales?",
+      "tipo": "escala"
+    },
+    {
+      "id": "1759371513262",
+      "texto": "¿Sentís que contás con las herramientas necesarias para realizar tu trabajo?",
+      "tipo": "opcion",
+      "opciones": [
+        "Sí",
+        "No"
+      ]
+    },
+    {
+      "id": "1759371544762",
+      "texto": "¿Cómo evaluás la comunicación dentro de tu equipo?",
+      "tipo": "escala"
+    },
+    {
+      "id": "1759371562744",
+      "texto": "¿Has experimentado altos niveles de estrés en las últimas semanas?",
+      "tipo": "opcion",
+      "opciones": [
+        "Siempre",
+        "Frecuentemente",
+        "A veces",
+        "Nunca"
+      ]
+    },
+    {
+      "id": "1759371587227",
+      "texto": "¿Te sentís reconocido por el trabajo que realizás?",
+      "tipo": "escala"
+    },
+    {
+      "id": "1759371701577",
+      "texto": "¿Qué recomendación darías para mejorar tu ambiente laboral?",
+      "tipo": "texto"
+    },
+    {
+      "id": "1759371718453",
+      "texto": "Si tuvieras que describir tu nivel de satisfacción general en la empresa, sería…",
+      "tipo": "texto"
+    }
+  ],
+  "respuestas": [
+    {
+      "id": "e1dd",
+      "preguntaId": "1759371513262",
+      "areaId": "1759371755183",
+      "valor": "Sí",
+      "fecha": "2025-10-02T14:38:56.335Z"
+    },
+    {
+      "id": "feb6",
+      "preguntaId": "1759371368144",
+      "areaId": "1759371755183",
+      "valor": "1",
+      "fecha": "2025-10-02T14:38:56.335Z"
+    },
+    {
+      "id": "9611",
+      "preguntaId": "1759371562744",
+      "areaId": "1759371755183",
+      "valor": "Siempre",
+      "fecha": "2025-10-02T14:38:56.335Z"
+    },
+    {
+      "id": "14cf",
+      "preguntaId": "1759371382947",
+      "areaId": "1759371755183",
+      "valor": "Sí",
+      "fecha": "2025-10-02T14:38:56.335Z"
+    },
+    {
+      "id": "3a1a",
+      "preguntaId": "1759371423777",
+      "areaId": "1759371755183",
+      "valor": "Siempre",
+      "fecha": "2025-10-02T14:38:56.335Z"
+    },
+    {
+      "id": "be74",
+      "preguntaId": "1759371457093",
+      "areaId": "1759371755183",
+      "valor": "3",
+      "fecha": "2025-10-02T14:38:56.335Z"
+    },
+    {
+      "id": "df4d",
+      "preguntaId": "1759371587227",
+      "areaId": "1759371755183",
+      "valor": "2",
+      "fecha": "2025-10-02T14:38:56.335Z"
+    },
+    {
+      "id": "1fb7",
+      "preguntaId": "1759371701577",
+      "areaId": "1759371755183",
+      "valor": "la comunicacion",
+      "fecha": "2025-10-02T14:38:56.335Z"
+    },
+    {
+      "id": "a944",
+      "preguntaId": "1759371544762",
+      "areaId": "1759371755183",
+      "valor": "1",
+      "fecha": "2025-10-02T14:38:56.335Z"
+    },
+    {
+      "id": "e52a",
+      "preguntaId": "1759371718453",
+      "areaId": "1759371755183",
+      "valor": "muy buena",
+      "fecha": "2025-10-02T14:38:56.335Z"
+    },
+    {
+      "id": "41fe",
+      "preguntaId": "1759371457093",
+      "areaId": "1759371730781",
+      "valor": "2",
+      "fecha": "2025-10-02T14:40:52.086Z"
+    },
+    {
+      "id": "a944",
+      "preguntaId": "1759371718453",
+      "areaId": "1759371730781",
+      "valor": "buena",
+      "fecha": "2025-10-02T14:40:52.086Z"
+    },
+    {
+      "id": "fb3a",
+      "preguntaId": "1759371423777",
+      "areaId": "1759371730781",
+      "valor": "Frecuentemente",
+      "fecha": "2025-10-02T14:40:52.086Z"
+    },
+    {
+      "id": "71db",
+      "preguntaId": "1759371382947",
+      "areaId": "1759371730781",
+      "valor": "No",
+      "fecha": "2025-10-02T14:40:52.086Z"
+    },
+    {
+      "id": "dffb",
+      "preguntaId": "1759371368144",
+      "areaId": "1759371730781",
+      "valor": "1",
+      "fecha": "2025-10-02T14:40:52.086Z"
+    },
+    {
+      "id": "44bb",
+      "preguntaId": "1759371701577",
+      "areaId": "1759371730781",
+      "valor": "la comunicacion",
+      "fecha": "2025-10-02T14:40:52.086Z"
+    },
+    {
+      "id": "1686",
+      "preguntaId": "1759371587227",
+      "areaId": "1759371730781",
+      "valor": "3",
+      "fecha": "2025-10-02T14:40:52.086Z"
+    },
+    {
+      "id": "c298",
+      "preguntaId": "1759371562744",
+      "areaId": "1759371730781",
+      "valor": "Frecuentemente",
+      "fecha": "2025-10-02T14:40:52.086Z"
+    },
+    {
+      "id": "d5f7",
+      "preguntaId": "1759371544762",
+      "areaId": "1759371730781",
+      "valor": "1",
+      "fecha": "2025-10-02T14:40:52.086Z"
+    },
+    {
+      "id": "9d57",
+      "preguntaId": "1759371513262",
+      "areaId": "1759371730781",
+      "valor": "Sí",
+      "fecha": "2025-10-02T14:40:52.086Z"
+    }
+  ],
+  "mensajes": [
+    {
+      "id": "f112",
+      "autor": "maria mora",
+      "texto": "hola",
+      "fecha": "2025-10-02T04:24:04.204Z",
+      "areaId": "1759371730781"
+    },
+    {
+      "id": "f81f",
+      "autor": "juan mora",
+      "texto": "hola",
+      "fecha": "2025-10-02T04:25:03.974Z",
+      "areaId": "1759371743761"
+    },
+    {
+      "id": "c9a2",
+      "autor": "ana mora",
+      "texto": "hola",
+      "fecha": "2025-10-02T14:39:47.883Z",
+      "areaId": "1759371755183"
+    },
+    {
+      "id": "14dc",
+      "autor": "maria mora",
+      "texto": "hola",
+      "fecha": "2025-10-02T14:41:16.320Z",
+      "areaId": "1759371730781"
+    },
+    {
+      "id": "aa93",
+      "autor": "Admin Principal",
+      "texto": "devuélvame mi letra A para que mi nombre vuelva a estar completo y pueda olvidarme de ti para siempre",
+      "fecha": "2025-11-16T23:18:22.138Z",
+      "areaId": ""
+    }
+  ],
+  "contactos": []
+}

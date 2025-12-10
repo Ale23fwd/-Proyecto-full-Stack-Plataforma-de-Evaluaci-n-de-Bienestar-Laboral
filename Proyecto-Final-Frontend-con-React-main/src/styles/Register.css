@@ -1,0 +1,7 @@
+/* mismo look que Login */
+.auth form{
+  background:#fff; border:1px solid var(--border); border-radius:var(--radius);
+  padding: var(--space-6); max-width: 680px; margin-top: var(--space-4);
+}
+.auth form > div{ margin-bottom: var(--space-3); }
+.auth button{ width:100%; }

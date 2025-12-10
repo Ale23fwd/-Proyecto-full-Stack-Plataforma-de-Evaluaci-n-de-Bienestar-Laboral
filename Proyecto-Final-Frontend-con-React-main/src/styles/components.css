@@ -1,0 +1,92 @@
+/* Bloques reutilizables */
+.section-block{
+  margin-top: var(--space-4);
+}
+
+.card{
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+}
+
+.list{
+  display: grid;
+  gap: var(--space-2);
+}
+
+.table-like li{
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Formularios */
+.form{
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+}
+
+.form > div{
+  margin-bottom: var(--space-3);
+}
+
+.form-grid{
+  display: grid;
+  gap: var(--space-3);
+}
+
+@media (min-width: 720px){
+  .form-grid-2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+  }
+}
+
+/* Filtros generales (ej: reportes, recomendaciones, comparar áreas) */
+.filtros{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: flex-end;
+  margin-bottom: var(--space-3);
+}
+
+/* Bloques blancos con borde (reportes, comparar, etc.) */
+.bloque{
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+/* Texto apagado */
+.muted{
+  color: var(--color-muted);
+}
+
+/* Pequeños helpers para Chat */
+.chat-top-bar{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: var(--space-3);
+}
+
+.chat-filtro-area{
+  min-width: 200px;
+}
+
+.chat-area-pill{
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(33, 64, 50, 0.06);
+  font-size: 0.75rem;
+  color: var(--color-muted);
+}
